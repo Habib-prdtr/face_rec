@@ -1,0 +1,19 @@
+# Environments
+venv/
+env/
+
+# Datasets
+DATASET/
+dataset/
+DATASET_FACES/
+dataset_faces/
+2/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Models
+*.keras
+*.h5
+*.pb
